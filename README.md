@@ -1,16 +1,20 @@
-# Bargain Beacon — Black Friday 2026 deal finder
+# black-friday-deal-finder-2026
 
-A static deal-finder site for Black Friday 2026: 13 real deals, each price
-checked at its store (or in a deals roundup naming the store) on 28 Nov
-2026, with an honest verdict (true low / strong / decent / modest), a
-same-product comparison across stores, and search + filters by category,
-store and discount.
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/woshipengqian-ctrl/black-friday-deal-finder-2026/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/woshipengqian-ctrl/black-friday-deal-finder-2026/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+
+Bargain Beacon — a Black Friday 2026 deal finder: 13 real deals, each price checked at its store on 28 Nov 2026, with honest verdicts and same-product comparison across stores.
 
 ## Run it
 
 ```sh
-node serve.ts            # serves app/ at http://localhost:8080
+node serve.ts
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=rrx2yx5v&utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01) · AI agents build software for cash rewards</sub>
 
 ## Hand it in
 
